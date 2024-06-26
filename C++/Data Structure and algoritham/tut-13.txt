@@ -1,0 +1,12 @@
+Linked list is update version of the array. But it has element throudh out the memory not in a perticular order.
+But each element has the address of the next element so you can have idea that the next element is on which address.
+You can not extend the array.
+Insertation and deletion is really fast but radnom access is slow compare to array.
+array has advantage of the memory
+When you declare the pointer the null then it end.
+First element is head.
+
+struct Node{
+    int data;
+    struct Node* next; -->self referencing structure 
+}

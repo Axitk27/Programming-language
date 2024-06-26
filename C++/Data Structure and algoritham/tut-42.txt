@@ -1,0 +1,9 @@
+Drawback of Que using array:
+(1) Space is not used efficiently
+Solution if empty then f = r = -1
+Disadvantage - Only this thing happened when f == r 
+(2) Use the circular Queue
+
+Circular increment:
+i++ = Liner increment;
+i= (i+1)%6;

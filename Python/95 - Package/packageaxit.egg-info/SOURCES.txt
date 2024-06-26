@@ -1,0 +1,8 @@
+Licence.txt
+Setup.py
+setup.py
+Package Axit/__init__.py
+packageaxit.egg-info/PKG-INFO
+packageaxit.egg-info/SOURCES.txt
+packageaxit.egg-info/dependency_links.txt
+packageaxit.egg-info/top_level.txt

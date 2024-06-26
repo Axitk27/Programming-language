@@ -1,0 +1,5 @@
+side 1 is used as you can have direct access of that element in linked list
+Head is in linked list -> top now
+stack empty condition(NULL)
+STack full -> Heap memory exhausted
+You can set the custom size of linked list

@@ -1,0 +1,13 @@
+// structure is almost same as class
+// bydefault everything in class is private so no need to define everytime
+// but you can not add function incide the structure
+// but secure is not compare to class
+
+// when you have private parameter you can not access directly outside the class
+// only a function incide the class can use this function
+// structure in c++ are typedef so no need to make the name short
+
+// typedef structure axit{
+
+// }ep;
+// no need to do this

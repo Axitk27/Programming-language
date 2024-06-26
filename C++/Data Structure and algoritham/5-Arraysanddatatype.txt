@@ -1,0 +1,13 @@
+ADT -> Minimal Requiremenet - Aatlu to hovu j joye tamari method ma 
+|--> Operation - Extra nakhi shkai
+
+Abstraction data type means - Do not go to the implementation detail just use the functanality.
+Arrays - Collection of same data type element and indexing by element.
+it will give me the continue memory byte.
+Array can not be resize as next memory block may be defined to someone.
+Element retrival in array is O(1)
+Element deletion in array is O(n)
+
+Types of arrays - 
+(1) Static arrays - size can not be changed
+(1) Dynamic arrays - size can be changed

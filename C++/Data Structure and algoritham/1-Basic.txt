@@ -1,0 +1,25 @@
+Way to arrange data in a main language
+Ex Array,Linked list,
+Data Structure - Way to arrange the data in RAM memory
+Algoritham - Sequence to solve the problem
+You can use any lanuguage to make the programming
+
+Database - Data which is stored in Harddisk drive to retrive and changed
+Database warehouse - Legacy data.The data which is not related to the main database but which is important to store and this thing can manage those 
+data as well
+Big Data - Really big data 
+
+
+memory layout
+
+Heap(dynamic Memory)
+stack (fun1-->fun2-->fun3)(all function will get executed one by one then memory will get deleted)
+static+global variable
+code segement (Code will copy here)
+
+code
+fun(2)
+fun1(fun2)
+
+main{
+}

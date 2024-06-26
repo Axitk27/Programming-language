@@ -1,0 +1,4 @@
+Step to calculate the time complexity
+(1) Drop the non dominant terms
+(2) Drop the constant terms
+(3) Break the code into the fragments

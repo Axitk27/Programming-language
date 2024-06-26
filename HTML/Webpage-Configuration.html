@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mecanum Wheel Car WiFi Control</title>
+    <style>
+        /* Basic styling for the page */
+        body {
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #3b3b3b;
+            color: white;
+        }
+        h1 {
+            margin-bottom: 20px;
+        }
+        .battery {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 10px 0;
+            font-size: 18px;
+        }
+        .controls {
+            display: grid;
+            grid-template-areas:
+                ". diagfwdleft forward diagfwdrght ."
+                ". left stop right ."
+                ". diagbackleft backward diagbackright ."
+                ". . ccw cw .";
+            gap: 10px;
+            margin: 20px 0;
+        }
+        .button {
+            width: 100px;
+            height: 50px;
+            font-size: 14px;
+            color: black;
+            background-color: #76a671;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: background-color 0.3s, transform 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .button:hover {
+            background-color: #4CAF50;
+            transform: translateY(-2px);
+        }
+        .button.stop {
+            background-color: #f44336;
+        }
+        .button.stop:hover {
+            background-color: #e53935;
+        }
+        .slider-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 20px 0;
+        }
+        .slider {
+            width: 80%;
+            max-width: 400px;
+        }
+        .info-button {
+            width: 100px;
+            height: 40px;
+            font-size: 14px;
+            color: black;
+            background-color: #76a671;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: background-color 0.3s, transform 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .info-button:hover {
+            background-color: #4CAF50;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <h1>Mecanum Wheel Car WiFi Control</h1>
+    <div class="battery" id="batteryStatus">
+        <span id="batteryVoltage">0 V</span> | <span id="batteryLevel">0%</span>
+    </div>
+    <div class="controls">
+        <button class="button" style="grid-area: forward;" onclick="sendCommand('rc 1,0,0')">↑</button>
+        <button class="button" style="grid-area: backward;" onclick="sendCommand('rc -1,0,0')">↓</button>
+        <button class="button" style="grid-area: left;" onclick="sendCommand('rc 0,1,0')">←</button>
+        <button class="button" style="grid-area: right;" onclick="sendCommand('rc 0,-1,0')">→</button>
+        <button class="button" style="grid-area: diagfwdrght;" onclick="sendCommand('rc 1,-1,0')">↗</button>
+        <button class="button" style="grid-area: diagfwdleft;" onclick="sendCommand('rc 1,1,0')">↖</button>
+        <button class="button" style="grid-area: diagbackright;" onclick="sendCommand('rc -1,-1,0')">↘</button>
+        <button class="button" style="grid-area: diagbackleft;" onclick="sendCommand('rc -1,1,0')">↙</button>
+        <button class="button stop" style="grid-area: stop;" onclick="sendCommand('rc 0,0,0')">Stop</button>
+        <button class="button" style="grid-area: cw;" onclick="sendCommand('rc 0,0,1')">CW</button>
+        <button class="button" style="grid-area: ccw;" onclick="sendCommand('rc 0,0,-1')">CCW</button>
+    </div>
+    <div class="slider-container">
+        <input type="range" min="1" max="255" value="5" class="slider" id="speedSlider" onchange="setSpeed(this.value)">
+        <p>Speed: <span id="speedValue">5</span></p>
+    </div>
+    <button class="info-button" onclick="showInfo()">INFO</button>
+
+    <script>
+        let speed = 5;  // Variable to hold the current speed value
+
+        // Open a WebSocket connection to the ESP32 WebSocket server
+        let socket = new WebSocket('ws://192.168.1.100:81'); // Replace with the actual IP and port of your ESP32 WebSocket server
+
+        // Log when the WebSocket is open
+        socket.onopen = function(event) {
+            console.log("WebSocket is open now.");
+        };
+
+        // Log when the WebSocket is closed
+        socket.onclose = function(event) {
+            console.log("WebSocket is closed now.");
+        };
+
+        // Log received messages
+        socket.onmessage = function(event) {
+            console.log("WebSocket message received:", event.data);
+        };
+
+        // Log errors
+        socket.onerror = function(error) {
+            console.error("WebSocket error observed:", error);
+        };
+
+        // Function to send commands to the ESP32 via WebSocket
+        function sendCommand(command) {
+            if (socket.readyState === WebSocket.OPEN) {
+                // Replace the placeholder with the current speed
+                command = command.replace('{speed}', speed);
+                socket.send(command);  // Send command if WebSocket is open
+            } else {
+                console.error("WebSocket is not open. ReadyState: " + socket.readyState);
+            }
+        }
+
+        // Function to set speed and send speed command
+        function setSpeed(newSpeed) {
+            speed = newSpeed;  // Update the current speed value
+            document.getElementById('speedValue').innerText = speed;  // Update speed display
+        }
+
+        // Function to fetch battery level (simulated here as placeholder)
+        function fetchBatteryLevel() {
+            fetch('/battery')
+                .then(response => response.json())
+                .then(data => {
+                    document.getElementById('batteryVoltage').innerText = data.voltage + ' V';
+                    document.getElementById('batteryLevel').innerText = data.level + '%';
+                })
+                .catch(error => console.error('Error fetching battery level:', error));
+        }
+
+        // Simulate fetching battery level every 5 seconds
+        setInterval(fetchBatteryLevel, 5000);
+    </script>
+</body>
+</html>

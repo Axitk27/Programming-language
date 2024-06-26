@@ -1,0 +1,13 @@
+Traversal = Visit each element of the array
+array has an advantage you can use the number of element as per your requirement like a[100] you can use 3 element also 
+continuous block in array
+Insertation = Add element in array
+If you are going outside the array size then it is called the overflow of the array.
+Deletion = Remove element from array
+Searching = To search the element
+(1) Linear search = Check one by one
+(2) Binary search = if it is sorted then first i will compare with first element and last element if not then i will find the mid and then 
+compare with mid value and now i have middle array now i will  repeat the process.
+sorting = Sorting algoritham 
+(1)Assending
+(2)Descending

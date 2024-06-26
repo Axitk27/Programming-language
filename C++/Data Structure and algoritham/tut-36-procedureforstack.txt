@@ -1,0 +1,18 @@
+a+b-c*d
+postfix-
+ab+cd*-
+steps to do
+(1) check for operend else print normal character
+a 
+(2)here you u get + add that in a stack
+a
+(3) checking 
+ab
+(4)- added in stack but + and - has same precedence so i will pop out + first and print  then will add -
+ab+
+(5) c and d printed
+ab+cd
+(6)* added in stack as it has precedence greter then -
+ab+cd
+(7) at the end will empty the stack
+ab+cd*-

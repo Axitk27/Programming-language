@@ -1,0 +1,13 @@
+assume one box and put the element into the box so first,second,third.....last. last thing you can take out first
+LIFO(Last in first out).(First in Last Out).
+train no dabbo assume kro ane ema manso ne bharo tme.
+stack memory structure is used
+
+How stack defined
+pointer at the topmost.along with the space to stored with the other element.
+define the stack
+push() - add the element
+pop() - Remove the element
+peek() - Value at the given position
+isEmpty()- stack is empty or not
+isFull() - Full or not

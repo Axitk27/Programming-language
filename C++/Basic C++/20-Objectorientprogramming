@@ -1,0 +1,32 @@
+this programming is bug free and make work the simple
+c is procedureal progeramming language
+
+object orienttaion
+class Animal:
+type
+name
+voice
+run
+
+dog.--->Object
+cat.--->Object
+
+
+*Works on the concept of class and object
+A class is a template to create a project.
+Class will not take any place in the memory yet but object will take the place
+
+Terminology:
+Classes - Basic template of project
+Object - Basic run entities
+Data abstraction & encapsulation - (bahar kadhva nu class mathi) (data type and function he unko Wrap krna data ko)
+inheritance - class created from another class
+Polymorphisam - Ability to take multipal function Ex- Gangadhar hi to shaktiman he
+Dynamic Binding - Parameter ne bind krva na apde phase ma krta e Ex. based on time good morning good night will passs based on the time
+Message passing - Object.message() format Ex- Chugli krvi ene j to kevai 6 
+
+Benifit:
+Code reusability
+Build secure system
+Software complexity can be managed
+

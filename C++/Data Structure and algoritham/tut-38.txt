@@ -1,0 +1,30 @@
+Queue - Number in line
+FIFO structure - first in first out structure.
+
+Stack - Je 6ede thi aavo tyathi j nikdo
+|     |
+|     |
+|     |
+|_____|
+
+Queue - Jyathi add thai tena virudh thi delete thai
+
+----------|
+
+Queue ADT:
+Data:
+Storage - Value store kro
+Ins End - Kya thi insert kro
+Del End - Kya thi delete kro
+
+Methods:
+enque - Add krvo hoy to
+dequeue - Delete krvo hoy too
+first val - Pelo kon 6
+last val - Last kon 6
+peek - joy lyo kon 6 line ma 
+
+How i can define this
+Using Arrays
+Using Linked list
+Using other Methods

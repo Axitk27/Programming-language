@@ -1,0 +1,18 @@
+//it means something inheritant by some one
+//importance
+//save the money and time
+//as class is already created so now no need to waste all of this thing
+
+//Terminology
+//(1) Base class - Existing class
+//(2) Derived class - New class created
+
+//Types of inheritance
+//(1)Single Inheritance - a Derived class with only one base class - Employee--->Programmer
+//(2)Multiple inheritance - a Derived class with more then one base class - Employee--->Programmer
+                                                                     //     Assitant--->        
+//(3)Hierchial inheritance - Severeal Derived class with one base class - Employee--->Programmer
+                                                                    //            --->Manager
+//(4)Multi level inheritance - Deriving a class from already derived class - Animal--->Mamal--->cow
+//(5)Hybrid inheritance - Combinanation of multiple inheritance // Animal --> Mamal-->Bat
+                                                                //        --> Bird

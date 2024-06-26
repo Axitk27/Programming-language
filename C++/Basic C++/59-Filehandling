@@ -1,0 +1,6 @@
+/* FIle is a data patter which is stored as pattern in pc
+file has some information. it stored in 0 or 1 at the base level
+stream - Input stream means data send from file to the program
+stream - Output stream means data send from the output to the file
+
+*/

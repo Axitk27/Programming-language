@@ -1,0 +1,28 @@
+Harry       Shubham
+
+taka a game from Shubham
+
+250kb - Internet - Algo 1 
+11Tb - Harddisk -  Algo 2
+
+if input is increasing then what is the time it take to complete the code is also increasing the time it takes is called time complexity.
+Study of efficiency of algoritham is called time complexity.
+
+t(n)2 = t1(n^0) + t2 + t3 + t4
+    = n^0
+    = O(n0)
+    = O(1) = BigO
+
+t(n)1 = t1 + (n/l2)
+      = l1*n^0 + n*l21
+      = n^1
+      = O(n^1)
+      = O(n^1)= Linear relation
+Which has power more can impact the time tacken by the algoritham
+
+O(1) constant time for algoritham 
+Ex. O(nlogn),O(n),O(n^2)
+
+O ----> Mathematical def - O(n) is also O(n^2) is also O(n^3) 
+|------>Industry def - Order of is called in industry.
+

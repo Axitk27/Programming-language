@@ -1,0 +1,8 @@
+circular linked list means that last element representating the first element
+
+Empty singly list :
+p->Null
+
+Empty circular linked list
+q is just for the empty and it is used for entering the list
+q -> (p-> a->b->p)

@@ -1,0 +1,34 @@
+/*Variable type
+int - -1 0 1 29 90
+float- 1.2 3.7 8.99
+char 'a' 'b' 'c' 
+double precision is higher compare to float - 6.7777686868769696 you can use to store this kind of number this is not possible in float
+Boolean - True False
+
+Syntex
+int sum = 34;
+int a = 20, b = 6;
+char letter = 'd';
+
+Variable Scope :
+Local Variable - Incide the function only
+Global Variable  - Define at the start 
+Global name and variable name should be same
+
+Data Types:
+(1) Built in - 
+int
+float
+char
+double
+
+(2) User defined 
+Struct
+Union
+Enum
+
+(3) Derived
+Array
+Function
+Pointer
+

@@ -1,0 +1,18 @@
+Asymptotic Notation
+
+Big O - A function f(n) said to be O(g(n)) if there exist c and n statisfy 0<=f(n)<=cg(n)
+for n>=n0.
+f(n) = n3 + 1
+g(n) = n3
+Now 0<= n3+1 <= c1*n3 so c1>=2 statisfy this condition n>=2
+
+Big Omega - A function is said to be bigomega(g(n)) if there is exist c and n statisfy
+0<=c*g(n)<=f(n)
+f(n) = n3 + 1
+g(n) = n3
+Now 0<= c2*n3 <= n3+1 so c<=1 statisfy this condition n<=1
+
+Big Theta - A function f(n) is Bigtheta(g(n)), if there is c1,c2 and n statisfy this
+function 0<=f(n)<=c1g(n) and 0<=c2*g(n)<=f(n) now combine both equaction
+0<=c2*n3<=f(n)<=c1*n3
+

@@ -1,0 +1,6 @@
+Insert - Increment at the backend O(1) - backind
+Removal = Remove element at ind 0. O(n) - frontind
+Que always start from the (frontend + 1) last element at the backend
+
+Empty = (Frontend = backend)
+Full = (backend = size-1) 

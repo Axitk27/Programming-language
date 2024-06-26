@@ -1,0 +1,28 @@
+Best Case - O(1) 
+Worst Case -
+Expected Case -  
+
+Algo 1
+You are comparing the value in array
+
+Case1- Your matching value at first element
+irrespective of the size it take the constant size. This is called the 
+best case.
+O(1)
+Case2 - Value at the last element irrespective of the size
+O(n) 
+Case3-O(sum of all possible runtimes/total number of possibilities)
+
+log(n) - Means that you are deviding your array to the n times. N ko kitne bar me devide
+kru ki vo 1 ke najdik aajayega.
+log(8) = 3(log(2))
+log(16) = 4(log(2))
+log(2) = log(2)
+log(m^n) = nlog(m)
+
+Worst case define the time complexity of the algoritham.
+
+Space complexity - Means if algoritham run on n times then it takes o(n) space.
+
+Asymptotic analysis is done in Big(o) because everyone has differnt Powerfull pc
+but growing or decrease will remain the same so it is not calculate in seconds.
