@@ -5,7 +5,7 @@ A = [0, 1; 0, -C/m];
 B = [0; 1/m];
 Q = [0.1, 0; 0, 10];
 R = [1];
-
+X0 = 0;
 S = [a, b; c, d];
 
 % Riccati equation
@@ -34,4 +34,4 @@ K5 = inv(R)*transpose(B)*S5;
 K6 = inv(R)*transpose(B)*S6;
 
 
-[K,S,E] = lqr(A,B,Q,R);
+[K,S,E] = lqr(A,B,Q,R)
