@@ -1,0 +1,2 @@
+syms K,s;
+sys = tf(K,s^2+3*-4)
