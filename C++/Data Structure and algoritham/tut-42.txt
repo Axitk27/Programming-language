@@ -6,4 +6,4 @@ Disadvantage - Only this thing happened when f == r
 
 Circular increment:
 i++ = Liner increment;
-i= (i+1)%6;
+i= (i+1)%size;
