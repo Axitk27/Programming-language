@@ -17,12 +17,12 @@ void delete_1(int n[],int position,int used){
     }
 }
 
-void insertation_2(int n[],int position,int Newelement,int used){
+void deletation_2(int n[],int position,int Newelement,int used){
     n[position] = 0;
     n[used] = Newelement;
 }
 int main(){
-    int n[100] = {1,2,3,4,5,6}; //we have reserved some extra space but defined only 6
+    int n[100] = {2,3,3,5,6,7}; //we have reserved some extra space but defined only 6
     int used = 6;
     display(n,used);
     cout<<endl;

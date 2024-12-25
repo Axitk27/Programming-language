@@ -36,7 +36,7 @@ void display(struct Myarray* a){
 
 int main(){
     struct Myarray array1;
-    arrayconstruction(&array1,10,2);
+    arrayconstruction(&array1,10,3);
     setnumber(&array1);
     display(&array1);
 

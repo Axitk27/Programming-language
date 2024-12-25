@@ -1,7 +1,10 @@
 {
     "files.associations": {
+        "*.html": "django-html",
         "ostream": "cpp",
         "iostream": "cpp",
-        "new": "cpp"
+        "new": "cpp",
+        "tut23.C": "cpp",
+        "tut-23.C": "cpp"
     }
 }

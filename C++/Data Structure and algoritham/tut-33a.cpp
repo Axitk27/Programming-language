@@ -13,7 +13,6 @@ using namespace std;
 
 class stack{
 
-
     int size;
     int top;
     char* arr;
@@ -101,7 +100,7 @@ class stack{
 
 int main(){
     class stack ob1;
-    string exp = "1+2+3+4+(4*((10)))";
+    string exp = "1+2+3+4+(4*((10))";
     int x = ob1.parenthsis(exp);
     if (x == 1)
         {

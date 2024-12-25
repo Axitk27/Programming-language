@@ -21,8 +21,8 @@ First check the precedence and if it has same then associativity
 How to convert prefix
 Ex- x-y*z
 (1) convert to prefix
-    (1) Parenthesige First
-    (x-(y*z))
+    (1) 
+    (x-(y*z))Parenthesige First
     (x-[*yz])
     -x*yz
 (2) Convert to Postfix

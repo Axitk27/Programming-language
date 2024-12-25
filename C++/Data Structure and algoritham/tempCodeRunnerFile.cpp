@@ -1,2 +1,2 @@
- // top = top->push(top, 12);
-    // cout<<top<<endl;
+data,3);
+    data->push(data,4);

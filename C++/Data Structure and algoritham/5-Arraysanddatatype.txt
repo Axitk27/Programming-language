@@ -10,4 +10,4 @@ Element deletion in array is O(n)
 
 Types of arrays - 
 (1) Static arrays - size can not be changed
-(1) Dynamic arrays - size can be changed
+(2) Dynamic arrays - size can be changed

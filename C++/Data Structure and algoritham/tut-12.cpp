@@ -27,7 +27,7 @@ int Binarysearch(int n[],int used,int element){
     high = used-1;
     mid = (low+high)/2;
 while(low<=high){
-    cout<<low<<" "<<mid<<" "<<high<<" "<<endl;
+    // cout<<low<<" "<<mid<<" "<<high<<" "<<endl;
     if(n[mid] == element){
         return mid;
     }

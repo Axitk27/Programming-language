@@ -75,5 +75,5 @@ int main()
     cout<<deque(q1)<<endl;
     delete[] q1->arr; // Free allocated memory
     delete q1; // Free allocated memory
-    return 0
+    return 0;
 }
