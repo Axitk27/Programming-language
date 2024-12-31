@@ -5,7 +5,7 @@ void printarray(int *A, int n)
 {
     for (int i = 0; i < n; i++)
     {
-        cout << A[i] << endl;
+        cout << A[i];
     }
     cout << endl;
 }
@@ -38,33 +38,55 @@ void BubblesortAdaptive(int *A, int n)
     }
 }
 
-void Insertaionsort(int *A, int n)
-{   int a = 0;
-    for (int i = 0; i < n; i++) // for number of pass
-    {
-        for (int j = i-1; j >= 0; j--) // for number of comparision in each array
-        {
-            if (A[j] > A[i])
-            {
-                a = A[j];
-                A[j] = A[i];
-                A[i] = a;
-            }
-            else{
+// void Insertaionsort(int *A, int n)
+// {   int a = 0;
+//     for (int i = 0; i < n; i++) // for number of pass
+//     {
+//         for (int j = i-1; j >= 0; j--) // for number of comparision in each array
+//         {
+//             if (A[j] > A[i])
+//             {
+//                 a = A[j];
+//                 A[j] = A[i];
+//                 A[i] = a;
+//             }
+//             else{
 
-            }
+//             }
+//         }
+//     }
+// }
+
+void Insertaionsort(int *A, int n)
+{   
+    for (int i = 0; i < n; i++)
+    {
+        int key = A[i];
+        int j = i-1;
+
+        while (j>=0 && A[j]>key )
+        {
+            A[j+1] = A[j];
+            j--;
+            printarray(A,n);
         }
+
+        A[j+1] = key;
+        printarray(A,n);
+        cout<<endl;
     }
+    
+    
 }
 
 int main()
 {
     int A[] = {8, 2, 3, 4, 5, 6};
     int n = 6 ;
-    cout << "Array" << endl;
-    printarray(A, n);
+    // cout << "Array" << endl;
+    // printarray(A, n);
+    // cout << "Sorted Array" << endl;
     Insertaionsort(A, n);
-    cout << "Sorted Array" << endl;
     printarray(A, n);
     return 0;
 }
