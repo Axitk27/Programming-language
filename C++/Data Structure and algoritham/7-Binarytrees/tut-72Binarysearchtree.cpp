@@ -55,7 +55,7 @@ int isBST(struct  Node* root){
 
 int main(){
     struct Node* data0,*data1,*data2,*data3,*data4,*data5,*data6;
-    data0 = constructnode(10);
+    data0 = constructnode(12);
     data1 = constructnode(8);
     data2 = constructnode(18);
     data3 = constructnode(6);
@@ -74,5 +74,7 @@ int main(){
     data2->right = data6;
 
     Inordertraversal(data0);
+    cout<<endl;
+    cout<<isBST(data0);
     return 0;
 }
