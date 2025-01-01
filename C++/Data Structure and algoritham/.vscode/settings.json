@@ -5,6 +5,8 @@
         "iostream": "cpp",
         "new": "cpp",
         "tut23.C": "cpp",
-        "tut-23.C": "cpp"
+        "tut-23.C": "cpp",
+        "array": "cpp",
+        "string": "cpp"
     }
 }
