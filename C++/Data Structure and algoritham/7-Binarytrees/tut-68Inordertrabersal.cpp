@@ -23,6 +23,7 @@ void displaydata(struct Node* n){
 
 void Inordertraversal(struct Node* root){
    if(root!= NULL){
+    Inordertraversal(root->left);
     cout<<root->data<<" ";
     Inordertraversal(root->right);
    }
